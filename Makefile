@@ -1,7 +1,7 @@
 CC = gcc
 BUILD_DIR = build
 SRC_FILES = src/is_palindrome.c
-TEST_FILES = tests/pal_test.c
+TEST_FILES = test/pal_test.c
 
 .PHONY: all test clean
 
