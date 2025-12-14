@@ -1,5 +1,6 @@
 #include<stdio.h>
-extern int pal(int  num);
+#include<assert.h>
+extern int pal(int num);
 
 void test_all(){
     assert(pal(121)==1);

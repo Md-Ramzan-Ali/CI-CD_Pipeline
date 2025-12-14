@@ -2,10 +2,10 @@
 int pal(int num){
     int temp,rem,sum=0;
     temp=num;
-    for(int i=0; i<num; i++){
+    while(num!=0){
         rem = num%10;
         sum=sum*10+rem;
-        num/=10;
+        num=num/10;
     }
     if(temp==sum){
         return 1;
